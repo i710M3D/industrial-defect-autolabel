@@ -1,0 +1,102 @@
+{
+  "category": "bottle",
+  "device": "cuda (NVIDIA GeForce RTX 2060)",
+  "split": {
+    "val": 25,
+    "test": 58,
+    "val_counts": {
+      "broken_large": 6,
+      "broken_small": 7,
+      "contamination": 6,
+      "good": 6
+    },
+    "test_counts": {
+      "broken_large": 14,
+      "broken_small": 15,
+      "contamination": 15,
+      "good": 14
+    }
+  },
+  "thresholds_from_val": {
+    "image": 41.6563606262207,
+    "pixel": 34.55626375386209,
+    "prompt": 34.55626375386209,
+    "vmin": 6.273426055908203,
+    "vmax": 69.00782012939453,
+    "prompt_factor": 1.0,
+    "val_image_f1": 1.0,
+    "val_dice_threshold_mask": 0.632432493016163,
+    "val_dice_sam_by_factor": {
+      "0.7": 0.5148521116275618,
+      "0.8": 0.6103121944098364,
+      "0.9": 0.6796696839709334,
+      "1.0": 0.7245575057514287,
+      "1.1": 0.6383015673124787,
+      "1.2": 0.6219505730733346,
+      "1.35": 0.5677910268573393,
+      "1.5": 0.49721254918430285
+    }
+  },
+  "detection": {
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9857577308240216,
+    "pro": 0.9485109448432922
+  },
+  "mask_quality_defective_images": {
+    "n_defective": 44,
+    "threshold": {
+      "iou": 0.5669480048756939,
+      "dice": 0.7133117373632601
+    },
+    "sam2": {
+      "iou": 0.7006680200680794,
+      "dice": 0.8071756888989231
+    },
+    "per_defect_type": {
+      "broken_large": {
+        "n": 14,
+        "iou_thr": 0.5863385150527655,
+        "dice_thr": 0.7366225609890023,
+        "iou_sam": 0.5478657559944489,
+        "dice_sam": 0.6929200654639961
+      },
+      "broken_small": {
+        "n": 15,
+        "iou_thr": 0.5267026158281971,
+        "dice_thr": 0.6854253000274961,
+        "iou_sam": 0.7864604434488522,
+        "dice_sam": 0.8755295896260992
+      },
+      "contamination": {
+        "n": 15,
+        "iou_thr": 0.5890955844245906,
+        "dice_thr": 0.7194414059816651,
+        "iou_sam": 0.7574910431560282,
+        "dice_sam": 0.8454603700443453
+      }
+    },
+    "sam2_better_iou_count": 32,
+    "sam2_worse_iou_count": 12
+  },
+  "pipeline": {
+    "image_classification": {
+      "accuracy": 0.9827586206896551,
+      "precision": 1.0,
+      "recall": 0.9772727272727273,
+      "f1": 0.9885057471264368,
+      "tp": 43,
+      "fp": 0,
+      "fn": 1,
+      "tn": 14
+    },
+    "dice_thr": 0.6949275489044249,
+    "dice_sam": 0.7848789952306902,
+    "good_images_with_mask_thr": 0,
+    "good_images_with_mask_sam": 0,
+    "n_good": 14
+  },
+  "timing_ms_per_image": {
+    "patchcore": 96.4,
+    "sam2": 338.8
+  }
+}

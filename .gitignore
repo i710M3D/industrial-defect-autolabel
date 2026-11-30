@@ -1,0 +1,31 @@
+# Dataset (MVTec AD license: download it yourself, never commit it)
+data/
+
+# Fitted models and downloaded checkpoints
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Large generated outputs (keep results/ metrics + figures, drop raw annotation dumps)
+results/**/annotations*.json
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Tools / OS
+.gradio/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
